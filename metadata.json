@@ -1,0 +1,6 @@
+{
+  "name": "즐겨찾기 매니저",
+  "description": "카테고리, 태그, 검색 및 빠른 실행 기능을 갖춘 웹 즐겨찾기(북마크) 관리 애플리케이션",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
